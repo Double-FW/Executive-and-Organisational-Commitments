@@ -236,4 +236,25 @@ class CommitmentsSyncTests(unittest.TestCase):
         self.assertNotIn('if',last)
         self.assertEqual(last['env']['HF_TOKEN'],'${{ secrets.HF_TOKEN }}')
 
+
+class CatalogueNavigation(unittest.TestCase):
+    def test_catalogue_routes_match_source(self):
+        import re
+        from urllib.parse import unquote
+        source=ROOT/'Commitments on Disability Inclusion.md'
+        headings=re.findall('^## (\\d+ .+)$',source.read_text(),re.M)
+        self.assertEqual(12,len(headings))
+        body=(ROOT/'README.md').read_text().split('## Commitment themes and evidence',1)[1].split('## What this collection can support',1)[0]
+        links=re.findall(r'^\| \[([^\]]+)\]\(([^)]+)\)',body,re.M)
+        self.assertEqual(headings,[label for label,_ in links])
+        for label,target in links:
+            path,fragment=target.split('#',1)
+            self.assertEqual(source,ROOT/unquote(path))
+            self.assertEqual(re.sub(r'[^\w\- ]','',label.lower()).replace(' ','-'),fragment)
+
+    def test_catalogue_source_review(self):
+        import hashlib
+        # A source edit requires reviewing the route descriptions and updating this digest.
+        self.assertEqual('52c2c51fe49477d12b8d57e7340a4ef0f9718001348ba09e996117ec35081a8b',hashlib.sha256((ROOT/'Commitments on Disability Inclusion.md').read_bytes()).hexdigest())
+
 if __name__=='__main__':unittest.main()
