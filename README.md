@@ -18,6 +18,25 @@ Turn disability-inclusion ambitions into credible, reviewable commitments: conne
 | Integrate structured records | [Schema guide](schemas/README.md) and [delivery template](templates/commitment-delivery-record.yaml) |
 | Use an AI assistant | [AGENTS.md](AGENTS.md) |
 
+## Commitment themes and evidence
+
+These are 12 themes of practitioner guidance derived from exploratory synthesis, not historical quotations, validated findings or adopted commitments. Use them to choose a relevant source, then follow the seven-stage prompt library. Confirm actual responsibility and decision authority; examples remain candidates for review.
+
+| Theme from the thematic guide | Intended purpose | Evidence or decision boundary |
+| --- | --- | --- |
+| [1 Foundations: promise, authority and scope](Commitments%20on%20Disability%20Inclusion.md#1-foundations-promise-authority-and-scope) | Define which promise applies to which people, services and decisions. | Actual scope, approved values and commitments, current authority; statements of intent are not results. |
+| [2 Workforce opportunity and culture](Commitments%20on%20Disability%20Inclusion.md#2-workforce-opportunity-and-culture) | Make recruitment, work, development and opportunity equitable. | Accessible complete processes and relevant evidence; outreach does not prove fair selection or progression. |
+| [3 Digital access, service journeys and experience](Commitments%20on%20Disability%20Inclusion.md#3-digital-access-service-journeys-and-experience) | Plan comparable digital and service journeys with meaningful choice. | Scoped technical and task evidence, support and recovery; a scan alone is insufficient. |
+| [4 Governance and shared responsibility](Commitments%20on%20Disability%20Inclusion.md#4-governance-and-shared-responsibility) | Connect promises to accountable delivery and review. | Confirmed delegation, owners, capacity, resources and authorised approval; proposed roles stay proposed. |
+| [5 Intersectionality, mental health and dignity](Commitments%20on%20Disability%20Inclusion.md#5-intersectionality-mental-health-and-dignity) | Protect dignity, autonomy and respectful participation. | Voluntary input, privacy and actual context; do not infer needs or conditions from identity or behaviour. |
+| [6 Assistive technology and workplace adjustments](Commitments%20on%20Disability%20Inclusion.md#6-assistive-technology-and-workplace-adjustments) | Make tools and adjustments usable in relevant work. | Actual task access and reviewed effectiveness; provision alone is not success. |
+| [7 Universal design and accessible-by-design practice](Commitments%20on%20Disability%20Inclusion.md#7-universal-design-and-accessible-by-design-practice) | Build reusable accessibility into design and brand systems. | Versioned guidance, implementation and service evidence; retain choices and alternatives. |
+| [8 Supply chain and procurement](Commitments%20on%20Disability%20Inclusion.md#8-supply-chain-and-procurement) | Translate priorities into procurement and supplier review. | Actual agreed terms, scoped supplier and acceptance evidence; declarations do not prove whole-service access. |
+| [9 Employee networks, allyship and participation](Commitments%20on%20Disability%20Inclusion.md#9-employee-networks-allyship-and-participation) | Enable networks and affected people to influence decisions. | Accessible participation, recorded influence and resourced delivery; network existence does not prove representation. |
+| [10 Measurement, benchmarking and evidence](Commitments%20on%20Disability%20Inclusion.md#10-measurement-benchmarking-and-evidence) | Select appropriate outcome measures and comparators. | Measure, scope, baseline, period and uncertainty; distinguish activity, output, outcome and impact. |
+| [11 Customer trust and brand promise](Commitments%20on%20Disability%20Inclusion.md#11-customer-trust-and-brand-promise) | Connect brand values to the actual customer experience. | Scoped inclusive research and functional evidence; do not declare feelings or infer loyalty. |
+| [12 Learning, assurance and renewal](Commitments%20on%20Disability%20Inclusion.md#12-learning-assurance-and-renewal) | Review, learn and renew only on supported evidence. | Exact versions, outcomes, unresolved feedback and human decisions; approval recommendations are not permission. |
+
 ## What this collection can support
 
 Executive communications, policy preparation, workforce and customer programmes, procurement, brand research and reporting. Use evidence across employment stages and service journeys. Connect functional access with dignity, choice, effort and satisfaction; do not claim that a technical test proves trust or belonging.

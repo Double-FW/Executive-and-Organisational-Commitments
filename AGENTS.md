@@ -40,7 +40,7 @@ For end-to-end commitment work, use the prompt library in this order: scope and 
 
 A user may request a bounded task, such as a source inventory or review of an existing draft. Perform only that bounded task when feasible, state its limits, and do not present it as a completed end-to-end assessment. Pause before a consequential next step when a stop condition below applies.
 
-Use the prompt templates in `prompts/README.md` and the existing delivery-record template where relevant. These are guidance and templates, not evidence that a workflow was run, a record was persisted, or a control was enforced.
+Use the [commitment theme catalogue](README.md#commitment-themes-and-evidence) to locate relevant guidance and evidence boundaries. It is a derivative navigation aid, not independent corpus evidence or adopted wording. Use the prompt templates in `prompts/README.md` and the existing delivery-record template where relevant. These are guidance and templates, not evidence that a workflow was run, a record was persisted, or a control was enforced.
 
 ## Evidence and uncertainty
 
